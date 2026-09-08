@@ -29,6 +29,11 @@ public class UserController {
                 """;
     }
 
+    @GetMapping("/say-hii")
+    public String hii () {
+        return "Hii, How are you...";
+    }
+
     @GetMapping("/profile")
     public Map<String, Object> profile
             (@AuthenticationPrincipal OidcUser oidcUser) {

@@ -13,4 +13,6 @@ public interface UserRepository extends JpaRepository<User, Long> {
                     String provider, String providerSubject
             );
 
+    Optional<User> findByEmail(String email);
+
 }

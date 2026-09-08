@@ -20,18 +20,27 @@ public class User {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    private String name;
+    private String username;
 
     private String email;
+
+    private String password;
 
     private String provider;
 
     private String providerSubject;
 
     public User(String name, String email, String provider, String providerSubject) {
-        this.name = name;
+        this.username = name;
         this.email = email;
         this.provider = provider;
         this.providerSubject = providerSubject;
+    }
+
+    public User(String name, String email, String password) {
+        this.username = name;
+        this.email = email;
+        this.provider = "Local";
+        this.password = password;
     }
 }
