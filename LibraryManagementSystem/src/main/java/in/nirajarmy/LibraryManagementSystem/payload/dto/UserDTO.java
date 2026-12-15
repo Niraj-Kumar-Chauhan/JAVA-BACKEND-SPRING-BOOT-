@@ -25,6 +25,8 @@ public class UserDTO {
 
     private String phone;
 
+    private String profileImage;
+
     @NotNull(message = "fullName is required")
     private String fullName;
 
