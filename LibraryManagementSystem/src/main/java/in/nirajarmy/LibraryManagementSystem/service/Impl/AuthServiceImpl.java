@@ -110,6 +110,7 @@ public class AuthServiceImpl implements AuthService {
         createdUser.setFullName(req.getFullName());
         createdUser.setLastLogin(LocalDateTime.now());
         createdUser.setRole(UserRole.ROLE_USER);
+        createdUser.setProfileImage(req.getProfileImage());
 
         System.out.println("user role: " + createdUser.getRole());
 
